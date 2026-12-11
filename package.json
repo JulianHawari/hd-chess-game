@@ -1,0 +1,17 @@
+{
+  "name": "royal-staunton-hd-chess",
+  "version": "1.0.0",
+  "private": true,
+  "description": "High-Definition Web Chess Platform with Real-Time Multiplayer, Web Worker AI, and Luxury Glassmorphic UI",
+  "scripts": {
+    "dev": "concurrently -n \"SERVER,CLIENT\" -c \"cyan,magenta\" \"npm run dev --prefix server\" \"npm run dev --prefix client\"",
+    "dev:server": "npm run dev --prefix server",
+    "dev:client": "npm run dev --prefix client",
+    "build": "npm run build --prefix server && npm run build --prefix client",
+    "typecheck": "npm run typecheck --prefix server && npm run typecheck --prefix client"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.0"
+  }
+}
+
